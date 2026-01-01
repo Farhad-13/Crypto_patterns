@@ -1,0 +1,32 @@
+crypto_patterns/
+│  ├─ README.md                         # Project description
+│  ├─ requirements.txt                  # Project requirements 
+│  ├─ config.yaml                       # Project configurations    
+│  ├─ .env                              # Tokens, passwords, and private information     
+│  ├─ Messages_sent_to_Telegram.txt     # Messages sent to Telegram (to prevent duplicate sending)
+│  └─ main.py                           # Main file (runs the worker for all timeframes)
+│                                        
+│                                            
+└─ Test_results/                        #Files and results of testing the algorithms
+│    │   
+│    │ ...
+│    │   
+│    └─ Test_data/                      #Data for testing	                                     
+│         └─ ...                                   
+│        
+│                                                                                                             
+└─ logs/                                       
+│    └─ app.log                         # Project logs
+│                                                  
+│                                               
+└─ core/                                       
+     ├─ worker.py                       # Running the process on a single timeframe
+     ├─ data_fetcher.py                 # Fetching the list of currencies + candlestick data
+     ├─ notifier.py                     # Sending messages to Telegram
+     ├─ logger.py                       # Log management
+     │                                             
+     └─ detectors/                             
+            ├─ double_top.py            # Double Top Detection Algorithm
+            ├─ double_Bottom.py	        # Double Bottom Detection Algorithm
+            ├─ qm_pattern.py            # QM Pattern Detection Algorithm
+            └─ range_breakout.py        # Range Breakout+Volume Algorithm

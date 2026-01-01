@@ -1,0 +1,9 @@
+ccxt==4.4.34
+numpy
+pandas==2.3.2
+pandas_ta
+python-dotenv==1.1.1
+PyYAML==6.0.2
+PyYAML==6.0.2
+Requests==2.32.5
+scipy==1.16.2

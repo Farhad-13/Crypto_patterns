@@ -1,0 +1,20 @@
+# Timeframes to analyze
+timeframes:
+  - "1h"
+  - "2h"
+  - "4h"
+
+Waiting_time_for_each_time_frame:
+    "1h": 60
+    "2h": 120
+    "4h": 240
+
+# Exchange settings
+exchange:
+  name: "kucoin"          # ccxt exchange id
+  top_symbols_limit: 40   # how many top coins to fetch
+  base_quote: "USDT"       # reference pair (e.g. BTC/USDT)
+  candle_limit_per_timeframe:   # Number of candles to fetch per symbol for each timeframe
+    "1h": 200
+    "2h": 200
+    "4h": 150
